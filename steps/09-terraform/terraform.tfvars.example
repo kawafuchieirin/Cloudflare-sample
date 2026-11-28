@@ -1,0 +1,6 @@
+# terraform.tfvars にコピーして使う（terraform.tfvars は .gitignore 済み）
+# API トークンはここに書かず、環境変数で渡すこと:
+#   export TF_VAR_cloudflare_api_token='...'
+
+account_id     = "0123456789abcdef0123456789abcdef"
+project_prefix = "handson-tf"

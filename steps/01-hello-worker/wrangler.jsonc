@@ -1,0 +1,24 @@
+{
+  // Worker の設定ファイル。JSONC なのでコメントが書ける
+  "$schema": "node_modules/wrangler/config-schema.json",
+
+  // Cloudflare 上での Worker の名前。*.workers.dev のサブドメインにもなる
+  "name": "01-hello-worker",
+
+  // エントリーポイント
+  "main": "src/index.ts",
+
+  // 利用する Workers ランタイムの日付。新しい機能や挙動変更はこの日付で制御される
+  "compatibility_date": "2026-11-01",
+
+  // 平文の環境変数。シークレットはここではなく `wrangler secret put` を使う
+  "vars": {
+    "GREETING": "こんにちは",
+    "ENVIRONMENT": "production"
+  },
+
+  // ダッシュボードで実行ログを見られるようにする（無料枠で使える）
+  "observability": {
+    "enabled": true
+  }
+}

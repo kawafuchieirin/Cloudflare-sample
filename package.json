@@ -1,0 +1,19 @@
+{
+  "name": "cloudflare-handson",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@9.15.9",
+  "scripts": {
+    "wrangler:login": "wrangler login",
+    "wrangler:logout": "wrangler logout",
+    "wrangler:whoami": "wrangler whoami",
+    "cf:login": "cf auth login",
+    "cf:whoami": "cf auth whoami",
+    "cf:search": "cf cli search"
+  },
+  "devDependencies": {
+    "cf": "1.0.0-rc.6",
+    "typescript": "7.0.2",
+    "wrangler": "4.169.0"
+  }
+}
